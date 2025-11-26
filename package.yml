@@ -1,0 +1,12 @@
+main: rsync.Rsync
+version: 1.0.0
+language: java
+package: rsync
+description: "rsync-java: synchronize local files and local directories"
+scripts:
+  start : jpm compile && jpm run
+  clean: rm -rf out/* dist
+  rsync: rsync -q -r rsync/ out/
+dependencies:
+repos:
+  - default: https://repo1.maven.org/maven2/
