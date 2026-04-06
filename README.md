@@ -1,3 +1,4 @@
+```
 rsync-java: synchronize local files and local directories
 Usage: rsync [options] <source> <destination>
 Options:
@@ -14,3 +15,4 @@ Examples:
   rsync src/ build/ --exclude=*.tmp --exclude jpm_dependencies/**
   rsync . ./backup -n --checksum --exclude .git/**
   rsync -h, --help           Show this help
+```
